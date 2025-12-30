@@ -67,8 +67,12 @@ public class labxpath {
 
         Assert.assertEquals(driver.getCurrentUrl(),"https://katalon-demo-cura.herokuapp.com/profile.php#login");
 
-       // driver.quit();
+        //this test case will be failed as i changed the final URL delibrately.
+        driver.quit();
 
 
     }
 }
+
+
+
