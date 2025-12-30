@@ -27,5 +27,6 @@ public class select_static {
 
         driver.quit();
 
+
     }
 }
